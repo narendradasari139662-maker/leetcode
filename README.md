@@ -20,6 +20,7 @@
 | [0039-combination-sum](https://github.com/narendradasari139662-maker/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/narendradasari139662-maker/leetcode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/narendradasari139662-maker/leetcode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/narendradasari139662-maker/leetcode/tree/master/0042-trapping-rain-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/narendradasari139662-maker/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/narendradasari139662-maker/leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/narendradasari139662-maker/leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/narendradasari139662-maker/leetcode/tree/master/0042-trapping-rain-water) |
 ## Greedy
 |  |
 | ------- |
@@ -81,4 +83,16 @@
 | ------- |
 | [0039-combination-sum](https://github.com/narendradasari139662-maker/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/narendradasari139662-maker/leetcode/tree/master/0040-combination-sum-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/narendradasari139662-maker/leetcode/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/narendradasari139662-maker/leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/narendradasari139662-maker/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
