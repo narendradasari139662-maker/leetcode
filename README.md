@@ -13,6 +13,7 @@
 | [0018-4sum](https://github.com/narendradasari139662-maker/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/narendradasari139662-maker/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/narendradasari139662-maker/leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/narendradasari139662-maker/leetcode/tree/master/0031-next-permutation) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@
 | [0018-4sum](https://github.com/narendradasari139662-maker/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/narendradasari139662-maker/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/narendradasari139662-maker/leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/narendradasari139662-maker/leetcode/tree/master/0031-next-permutation) |
 ## Greedy
 |  |
 | ------- |
